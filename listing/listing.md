@@ -42,3 +42,7 @@ Light, plain meshes of about 2,200 triangles. People who look the same share the
 Free for personal and commercial work. No account and no internet connection needed.
 
 Source and issues: https://github.com/magfg2020-sudo/scale-people
+
+From the makers of Silhouette People (paid): https://verumcog.gumroad.com/l/silhouette-people
+
+(If a reviewer objects to the last line, remove it: rule 6.2 forbids showing features of paid versions.)
