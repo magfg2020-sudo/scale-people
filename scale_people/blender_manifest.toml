@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "scale_people"
+version = "1.0.0"
+name = "Scale People"
+tagline = "Click to place true-to-size people that show scale"
+maintainer = "Silhouette People"
+type = "add-on"
+website = "https://github.com/magfg2020-sudo/scale-people"
+tags = ["Add Mesh", "3D View"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
