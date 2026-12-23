@@ -30,6 +30,8 @@ The height is exact: 1.80 m is 1.80 m from sole to crown. A hat or bun adds a li
 
 ![The eight poses](docs/poses.jpg)
 
+Need a whole crowd? [Fill stairs or stands with people](https://magfg2020-sudo.github.io/people-silhouettes/crowd-on-stairs.html) with Geometry Nodes: steps and a free .blend file.
+
 ## Good to know
 
 - Man, woman, child; 8 poses; coat, hat, hair bun. No faces or fingers.
