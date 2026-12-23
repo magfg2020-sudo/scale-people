@@ -2,6 +2,7 @@
 import bpy, sys, traceback, os
 out = sys.argv[sys.argv.index('--') + 1]; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import scale_people; scale_people.register()
+bpy.context.preferences.filepaths.temporary_directory = out  # keeps the owner's recovery file
 log = open(os.path.join(out, 'click.txt'), 'w'); say = lambda *a: (print(*a, file=log), log.flush())
 P = lambda: [o for o in bpy.data.objects if 'sp_kind' in o]
 def run():
