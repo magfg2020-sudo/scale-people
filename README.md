@@ -40,7 +40,9 @@ The height is exact: 1.80 m is 1.80 m from sole to crown. A hat or bun adds a li
 
 ## Need crowds, walking people or more poses?
 
-[Silhouette People](https://verumcog.gumroad.com/l/silhouette-people) is our paid add-on ($9): 24 poses, posable bones, crowds and a walk cycle.
+[Silhouette People](https://verumcog.gumroad.com/l/silhouette-people) is our paid add-on ($9): 24 poses, posable bones, a walk cycle, and crowds that fill stairs, stands and terrain.
+
+[![A crowd standing on the steps of an amphitheatre](docs/stands.jpg)](https://verumcog.gumroad.com/l/silhouette-people)
 
 Need flat pictures instead? [48 free people silhouettes](https://magfg2020-sudo.github.io/people-silhouettes/) as SVG and PNG.
 
